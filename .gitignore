@@ -10,12 +10,5 @@ tfenv/
 models/*.joblib
 models/*.pkl
 
-# Data
-data/*.csv
-
-# Outputs
-outputs/*.png
-outputs/*.txt
-
 # VS Code
 .vscode/
