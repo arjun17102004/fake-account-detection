@@ -1,0 +1,39 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Fake Account Detection (RandomForest)</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Fake Account Detection — Random Forest</h1>
+
+    <div class="controls">
+      <a class="btn" href="/generate">Generate Dataset</a>
+      <a class="btn" href="/train">Train RandomForest</a>
+    </div>
+
+    <h2>Predict Single Account</h2>
+    <form method="POST">
+      <label>Followers count: <input type="number" name="followers_count" value="120"></label>
+      <label>Following count: <input type="number" name="following_count" value="900"></label>
+      <label>Account age (days): <input type="number" name="account_age_days" value="10"></label>
+      <label>Avg posts/day: <input type="number" step="0.01" name="avg_posts_per_day" value="0.1"></label>
+      <label>Avg likes: <input type="number" step="0.1" name="avg_likes" value="1.2"></label>
+      <label>Bio length: <input type="number" name="bio_length" value="0"></label>
+      <label>Has profile pic (0/1): <input type="number" min="0" max="1" name="has_profile_pic" value="0"></label>
+      <label>Interactions/post: <input type="number" step="0.01" name="interactions_per_post" value="0.8"></label>
+      <label>Follower/Following ratio: <input type="number" step="0.001" name="follower_following_ratio" value="0.133"></label>
+      <label>Spam words count: <input type="number" name="spam_words_count" value="2"></label>
+
+      <button type="submit" class="btn">Predict</button>
+    </form>
+
+    <div class="note">
+      Use Generate → Train before predicting for best results.
+    </div>
+
+  </div>
+</body>
+</html>

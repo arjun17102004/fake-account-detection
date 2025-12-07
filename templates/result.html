@@ -1,0 +1,21 @@
+<!doctype html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Prediction Result</title>
+  <link rel="stylesheet" href="/static/css/styles.css">
+</head>
+<body>
+  <div class="container">
+    <h1>Prediction Result</h1>
+
+    <p><strong>Label:</strong> {{ label }}</p>
+    <p><strong>Probability of being fake:</strong> {{ prob }}%</p>
+
+    <h3>Input features</h3>
+    <pre>{{ sample }}</pre>
+
+    <a href="/" class="btn">Back</a>
+  </div>
+</body>
+</html>

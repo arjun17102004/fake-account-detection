@@ -1,0 +1,21 @@
+# Python
+__pycache__/
+*.pyc
+
+# Virtual environment
+venv/
+tfenv/
+
+# Models
+models/*.joblib
+models/*.pkl
+
+# Data
+data/*.csv
+
+# Outputs
+outputs/*.png
+outputs/*.txt
+
+# VS Code
+.vscode/
